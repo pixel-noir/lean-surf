@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="lean-surf : naviguer plus, brûler moins" width="100%">
+  <img src="assets/banner.svg" alt="lean-surf : naviguer plus, brûler moins" width="100%">
 </p>
 
 <p align="center">
@@ -21,6 +21,10 @@ Tu demandes à ton agent de relever trois prix sur une boutique. Il prend une ca
 Chacun de ces résultats **reste dans le contexte et est renvoyé à chaque tour suivant**. Une capture prise à l'étape 3 d'une tâche de 30 étapes est payée environ 27 fois de plus.
 
 **lean-surf** obtient la même réponse avec une fraction des tokens.
+
+<p align="center">
+  <img src="assets/cost-animated.svg" alt="Comparaison animée : l'agent par défaut accumule environ 24 600 tokens de captures et de pages, lean-surf en demande environ 300 pour la même réponse" width="760">
+</p>
 
 ## Ce qui change
 
@@ -102,7 +106,7 @@ cp -r lean-surf/skills/lean-surf ~/.claude/skills/
 
 Il s'active tout seul dès qu'une tâche a besoin d'une page web ou d'un outil de navigation. Tu peux aussi dire `navigation économe`, `économise les tokens` ou `lean-surf`. Les déclencheurs anglais (`browse cheap`, `save tokens browsing`) marchent aussi. L'agent répond toujours dans ta langue.
 
-Le mode reste actif toute la session. Pour l'arrêter, dis `surf off` ou `mode normal`.
+Le mode reste actif toute la session. Pour l'arrêter, dis `surf off` ou `normal mode`.
 
 Fonctionne avec **Claude in Chrome**, le **navigateur intégré**, **Playwright MCP** et **Chrome DevTools MCP**.
 
@@ -110,7 +114,7 @@ Fonctionne avec **Claude in Chrome**, le **navigateur intégré**, **Playwright 
 |---|---|
 | `lite` | Le bon outil d'abord, lectures ciblées, petites captures. Pas de délégation forcée. |
 | `full` | **Par défaut.** Tout, plus un sous-agent pour toute tâche de plus de 3 actions, actions groupées et URL d'abord. |
-| `ultra` | `full`, plus aucune capture sauf si la tâche est visuelle, délégation dès 2 actions, budget d'étapes, sortie d'extraction plafonnée. |
+| `ultra` | `full`, plus aucune capture sauf si tu le demandes ou si la tâche est visuelle, délégation dès 2 actions, budget d'étapes, sortie d'extraction plafonnée. |
 
 Change de niveau avec `lean-surf lite`, `lean-surf full` ou `lean-surf ultra`.
 
