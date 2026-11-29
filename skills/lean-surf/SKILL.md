@@ -59,7 +59,7 @@ Use the first one that answers the question:
 4. **Page text, capped**: always pass `max_chars` (start at 3000–5000, raise only if the answer is not there).
 5. **Screenshot**: last resort (section 4).
 
-Same rules for other browser tools: Playwright `browser_snapshot` and DevTools `take_snapshot` are full trees. Prefer `evaluate` / `evaluate_script` with targeted JS. Playwright MCP also returns a snapshot after **every** action, which is another reason to delegate it to a subagent.
+Same rules for other browser tools: Playwright `browser_snapshot` and DevTools `take_snapshot` are full trees. Prefer `browser_evaluate` / `evaluate_script` with targeted JS. Playwright MCP also returns a snapshot after **every** action, which is another reason to delegate it to a subagent.
 
 Network and console: always filter (`urlPattern`, `pattern`, `onlyErrors`). Never list everything.
 

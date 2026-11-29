@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="lean-surf: browse more, burn less" width="100%">
+  <img src="assets/banner.svg" alt="lean-surf: browse more, burn less" width="100%">
 </p>
 
 <p align="center">
@@ -21,6 +21,10 @@ You ask your agent to grab three prices from a shop. It takes a screenshot, dump
 Every one of those results **stays in context and is re-sent on every later turn**. A screenshot at step 3 of a 30-step task is paid about 27 more times.
 
 **lean-surf** gets the same answer with a fraction of the tokens.
+
+<p align="center">
+  <img src="assets/cost-animated.svg" alt="Animated comparison: the default agent piles up about 24,600 tokens of screenshots and page dumps, lean-surf needs about 300 for the same answer" width="760">
+</p>
 
 ## What it changes
 
@@ -100,7 +104,7 @@ cp -r lean-surf/skills/lean-surf ~/.claude/skills/
 
 ## Usage
 
-It kicks in on its own as soon as a task needs a web page or a browser tool. You can also say `lean-surf`, `browse cheap` or `save tokens browsing`. In French, `navigation économe` or `économise les tokens` work too.
+It kicks in on its own as soon as a task needs a web page or a browser tool. You can also say `lean-surf`, `browse cheap` or `save tokens browsing`. In French, `navigation économe` or `économise les tokens` work too. The agent replies in your language.
 
 It stays on for the whole session. To turn it off, say `surf off` or `normal mode`.
 
@@ -110,7 +114,7 @@ Works with **Claude in Chrome**, the **built-in browser**, **Playwright MCP** an
 |---|---|
 | `lite` | Right tool first, surgical reads, small screenshots. No forced delegation. |
 | `full` | **Default.** Everything, plus a subagent for any task over 3 actions, batching and URL-first. |
-| `ultra` | `full`, plus no screenshot unless the task is visual, delegation from 2 actions, step budget, capped extraction output. |
+| `ultra` | `full`, plus no screenshot unless you ask or the task is visual, delegation from 2 actions, step budget, capped extraction output. |
 
 Switch levels with `lean-surf lite`, `lean-surf full` or `lean-surf ultra`.
 
