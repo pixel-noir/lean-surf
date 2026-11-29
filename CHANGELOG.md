@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — 2026-11-29
+
+- README (EN and FR): SVG banner and animated demo. The FR trigger `mode normal` is now `normal mode`, matching SKILL.md.
+- SKILL.md: `evaluate` renamed `browser_evaluate`, the real Playwright tool name.
+- README: `ultra` level wording aligned with SKILL.md.
+
 ## 1.0.0 — 2026-11-21
 
 - First release: `lite`, `full` and `ultra` levels; tool ladder (API → fetch → browser); subagent delegation; surgical reads; small screenshots; URL-first actions; never-cut safety rules. Works with Claude in Chrome, the built-in browser, Playwright MCP and Chrome DevTools MCP.
