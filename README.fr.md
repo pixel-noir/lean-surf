@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="lean-surf : naviguer plus, brûler moins" width="100%">
+  <img src="assets/banner.png" alt="lean-surf : naviguer plus, brûler moins" width="100%">
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="Licence MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-c8321e?style=flat-square" alt="version 1.0.1">
+  <img src="https://img.shields.io/badge/version-1.0.2-c8321e?style=flat-square" alt="version 1.0.2">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Plugin Claude Code">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -23,7 +23,7 @@ Chacun de ces résultats **reste dans le contexte et est renvoyé à chaque tour
 **lean-surf** obtient la même réponse avec une fraction des tokens.
 
 <p align="center">
-  <img src="assets/cost-animated.svg" alt="Comparaison animée : l'agent par défaut accumule environ 24 600 tokens de captures et de pages, lean-surf en demande environ 300 pour la même réponse" width="760">
+  <img src="assets/cost-animated.gif" alt="Comparaison animée : l'agent par défaut accumule environ 24 600 tokens de captures et de pages, lean-surf en demande environ 300 pour la même réponse" width="760">
 </p>
 
 ## Ce qui change
