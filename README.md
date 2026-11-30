@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="lean-surf: browse more, burn less" width="100%">
+  <img src="assets/banner.png" alt="lean-surf: browse more, burn less" width="100%">
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-c8321e?style=flat-square" alt="version 1.0.1">
+  <img src="https://img.shields.io/badge/version-1.0.2-c8321e?style=flat-square" alt="version 1.0.2">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -23,7 +23,7 @@ Every one of those results **stays in context and is re-sent on every later turn
 **lean-surf** gets the same answer with a fraction of the tokens.
 
 <p align="center">
-  <img src="assets/cost-animated.svg" alt="Animated comparison: the default agent piles up about 24,600 tokens of screenshots and page dumps, lean-surf needs about 300 for the same answer" width="760">
+  <img src="assets/cost-animated.gif" alt="Animated comparison: the default agent piles up about 24,600 tokens of screenshots and page dumps, lean-surf needs about 300 for the same answer" width="760">
 </p>
 
 ## What it changes

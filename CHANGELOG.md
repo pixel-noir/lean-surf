@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — 2026-11-30
+
+- README (EN and FR): banner and animated cost demo now ship as PNG and GIF instead of SVG, to meet the plugin directory rules. Animations unchanged.
+
 ## 1.0.1 — 2026-11-29
 
 - README (EN and FR): SVG banner and animated demo. The FR trigger `mode normal` is now `normal mode`, matching SKILL.md.

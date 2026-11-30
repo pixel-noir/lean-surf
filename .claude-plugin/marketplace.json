@@ -10,7 +10,7 @@
       "name": "lean-surf",
       "source": "./",
       "description": "Cuts the tokens an agent burns while browsing, without skipping the checks that matter.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }
