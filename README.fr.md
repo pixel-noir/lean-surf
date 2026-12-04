@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="Licence MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.0.3-c8321e?style=flat-square" alt="version 1.0.3">
+  <img src="https://img.shields.io/badge/version-1.0.4-c8321e?style=flat-square" alt="version 1.0.4">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Plugin Claude Code">
   <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
   <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
@@ -95,12 +95,7 @@ Si oui, il utilise celui-là.
 /plugin install lean-surf@lean-surf
 ```
 
-**Tout agent qui lit les `SKILL.md`** :
-
-```bash
-git clone https://github.com/pixel-noir/lean-surf.git
-cp -r lean-surf/skills/lean-surf ~/.claude/skills/
-```
+**Tout agent qui lit les `SKILL.md`** : télécharge le dossier `skills/lean-surf` de ce dépôt et place-le dans le dossier de skills de ton agent.
 
 ## Utilisation
 

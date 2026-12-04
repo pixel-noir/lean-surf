@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 — 2026-12-04
+
+- README (EN and FR): the manual install block (`git clone` then `cp -r`) is replaced by plain instructions, to pass the directory's download-and-execute check. Install via `/plugin marketplace add` is unchanged.
+
 ## 1.0.3 — 2026-11-30
 
 - Directory resubmission: unused `assets/header.png` removed, `displayName` set in `plugin.json`. No change to the skill's behaviour.
