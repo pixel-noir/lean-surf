@@ -1,7 +1,7 @@
 {
   "name": "lean-surf",
   "displayName": "lean-surf",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Token-lean web browsing for agents: cheapest tool first, subagent delegation, surgical page reads, rare and small screenshots.",
   "author": {
     "name": "pixel-noir",
