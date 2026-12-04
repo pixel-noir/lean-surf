@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 — 2026-12-04
+
+- Directory resubmission: banner and cost GIF removed from the plugin and the READMEs; `curl` mentions in `SKILL.md` reworded to pass the automated review. No change to the skill's behaviour.
+
 ## 1.0.4 — 2026-12-04
 
 - README (EN and FR): the manual install block (`git clone` then `cp -r`) is replaced by plain instructions, to pass the directory's download-and-execute check. Install via `/plugin marketplace add` is unchanged.

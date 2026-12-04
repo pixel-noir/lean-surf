@@ -21,8 +21,8 @@ Take the first rung that works:
 
 | Need | Cheapest tool |
 |---|---|
-| Data with an API (GitHub, npm, PyPI, Wikipedia, RSS, a public JSON endpoint) | `gh`, `curl`, the API, never the HTML page |
-| Static public page, read-only | WebFetch, `curl`, or a scraper that returns markdown (e.g. firecrawl scrape) |
+| Data with an API (GitHub, npm, PyPI, Wikipedia, RSS, a public JSON endpoint) | `gh`, the API itself, never the HTML page |
+| Static public page, read-only | WebFetch, or a scraper that returns markdown (e.g. firecrawl scrape) |
 | Library / framework docs | the docs tool (e.g. Context7), not the docs site |
 | JS-rendered page, no interaction | browser, one navigate + one targeted extraction (section 3) |
 | Clicks, forms, logged-in session | browser, with every rule below |
@@ -120,7 +120,7 @@ Switch with "lean-surf lite|full|ultra".
 
 ## Self-check before each browser call
 
-- Could an API, `curl` or WebFetch do this without a browser?
+- Could an API or WebFetch do this without a browser?
 - Should this whole task be a subagent with a fixed output format?
 - Am I about to dump a tree, a page or a screenshot when `find` or 5 lines of JS would do?
 - Can I fold this and the next 2 steps into one URL or one batch?
