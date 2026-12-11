@@ -1,14 +1,4 @@
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="Licence MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.0.5-c8321e?style=flat-square" alt="version 1.0.5">
-  <img src="https://img.shields.io/badge/Claude_Code-plugin-5b554b?style=flat-square" alt="Plugin Claude Code">
-  <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-2f6b3a?style=flat-square" alt="Agent Skill">
-  <a href="https://paypal.me/BEMahdi"><img src="https://img.shields.io/badge/buy_me_a_coffee-PayPal-5b554b?style=flat-square&logo=paypal&logoColor=white" alt="Buy me a coffee"></a>
-</p>
-
-<p align="center">
-  <a href="README.md">English</a> · <b>Français</b>
-</p>
+[English](./) · **Français**
 
 ---
 
@@ -78,16 +68,11 @@ Si oui, il utilise celui-là.
 
 </details>
 
-## Installation
+## L'obtenir
 
-**Claude Code** (en plugin) :
+**Claude Code** : ce dépôt est aussi une marketplace de plugins. Ajoute `pixel-noir/lean-surf` depuis le menu des plugins, puis active **lean-surf**.
 
-```text
-/plugin marketplace add pixel-noir/lean-surf
-/plugin install lean-surf@lean-surf
-```
-
-**Tout agent qui lit les `SKILL.md`** : télécharge le dossier `skills/lean-surf` de ce dépôt et place-le dans le dossier de skills de ton agent.
+**Autres agents** qui chargent des fichiers de skill : copie le dossier `skills/lean-surf` dans le dossier de skills de ton agent.
 
 ## Utilisation
 
@@ -115,7 +100,7 @@ Change de niveau avec `lean-surf lite`, `lean-surf full` ou `lean-surf ultra`.
 
 ## Soutenir
 
-Si ce projet t'a aidé, [offre-moi un café ☕️](https://paypal.me/BEMahdi).
+Si ce projet t'a aidé, tu peux m'offrir un café ☕️ : le lien est en bas de la [page principale](./).
 
 ## Licence
 
