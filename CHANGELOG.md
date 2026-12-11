@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 — 2026-12-11
+
+- Directory resubmission: setup section removed from the docs (EN and FR). No change to the skill's behaviour.
+
 ## 1.0.6 — 2026-12-11
 
 - Directory resubmission: setup commands, package manager names and web addresses removed from every file the automated text check reads. No change to the skill's behaviour.

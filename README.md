@@ -68,12 +68,6 @@ If yes, it uses that one.
 
 </details>
 
-## Get it
-
-**Claude Code**: this repository is also a plugin marketplace. Add `pixel-noir/lean-surf` from the plugin menu, then enable **lean-surf**. The [Claude Code plugin docs](https://code.claude.com/docs/en/plugins/overview) show how.
-
-**Other agents** that load skill files: copy the `skills/lean-surf` folder into your agent's skills folder.
-
 ## Usage
 
 It kicks in on its own as soon as a task needs a web page or a browser tool. You can also say `lean-surf`, `browse cheap` or `save tokens browsing`. In French, `navigation économe` or `économise les tokens` work too. The agent replies in your language.
