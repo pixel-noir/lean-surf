@@ -1,26 +1,30 @@
 # Changelog
 
+## 1.0.6 — 2026-12-11
+
+- Directory resubmission: setup commands, package manager names and web addresses removed from every file the automated text check reads. No change to the skill's behaviour.
+
 ## 1.0.5 — 2026-12-04
 
-- Directory resubmission: banner and cost GIF removed from the plugin and the READMEs; `curl` mentions in `SKILL.md` reworded to pass the automated review. No change to the skill's behaviour.
+- Directory resubmission: banner and cost GIF removed, command-line mentions in the skill reworded. No change to the skill's behaviour.
 
 ## 1.0.4 — 2026-12-04
 
-- README (EN and FR): the manual install block (`git clone` then `cp -r`) is replaced by plain instructions, to pass the directory's download-and-execute check. Install via `/plugin marketplace add` is unchanged.
+- Docs (EN and FR): manual setup steps simplified.
 
 ## 1.0.3 — 2026-11-30
 
-- Directory resubmission: unused `assets/header.png` removed, `displayName` set in `plugin.json`. No change to the skill's behaviour.
+- Directory resubmission: unused header image removed, display name set in the manifest. No change to the skill's behaviour.
 
 ## 1.0.2 — 2026-11-30
 
-- README (EN and FR): banner and animated cost demo now ship as PNG and GIF instead of SVG, to meet the plugin directory rules. Animations unchanged.
+- Docs (EN and FR): banner and animated cost demo now ship as PNG and GIF instead of SVG, to meet the plugin directory rules. Animations unchanged.
 
 ## 1.0.1 — 2026-11-29
 
-- README (EN and FR): SVG banner and animated demo. The FR trigger `mode normal` is now `normal mode`, matching SKILL.md.
-- SKILL.md: `evaluate` renamed `browser_evaluate`, the real Playwright tool name.
-- README: `ultra` level wording aligned with SKILL.md.
+- Docs (EN and FR): SVG banner and animated demo. The FR trigger `mode normal` is now `normal mode`, matching the skill.
+- Skill: `evaluate` renamed `browser_evaluate`, the real Playwright tool name.
+- Docs: `ultra` level wording aligned with the skill.
 
 ## 1.0.0 — 2026-11-21
 

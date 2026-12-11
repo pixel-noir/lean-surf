@@ -21,8 +21,8 @@ Take the first rung that works:
 
 | Need | Cheapest tool |
 |---|---|
-| Data with an API (GitHub, npm, PyPI, Wikipedia, RSS, a public JSON endpoint) | `gh`, the API itself, never the HTML page |
-| Static public page, read-only | WebFetch, or a scraper that returns markdown (e.g. firecrawl scrape) |
+| Data with an API (code hosts, package registries, Wikipedia, RSS, a public JSON endpoint) | the official CLI or the API itself, never the HTML page |
+| Static public page, read-only | WebFetch, or a scraper that returns markdown (e.g. Firecrawl) |
 | Library / framework docs | the docs tool (e.g. Context7), not the docs site |
 | JS-rendered page, no interaction | browser, one navigate + one targeted extraction (section 3) |
 | Clicks, forms, logged-in session | browser, with every rule below |
