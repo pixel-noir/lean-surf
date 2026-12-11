@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 — 2026-12-11
+
+- Docs (EN and FR): link to the Claude directory listing and to the latest release notes. No change to the skill's behaviour.
+
 ## 1.0.7 — 2026-12-11
 
 - Directory resubmission: setup section removed from the docs (EN and FR). No change to the skill's behaviour.

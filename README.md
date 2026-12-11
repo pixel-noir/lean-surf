@@ -68,6 +68,10 @@ If yes, it uses that one.
 
 </details>
 
+## Where to find it
+
+**lean-surf** is listed in the [Claude directory](https://claude.ai/customize/plugins/id/2a303dc2-7acc-44b5-a6bc-32fb2c2a97b0%40anthropic-plugin-directory?via=directory). The other ways to get it are in the [latest release notes](https://github.com/pixel-noir/lean-surf/releases/latest).
+
 ## Usage
 
 It kicks in on its own as soon as a task needs a web page or a browser tool. You can also say `lean-surf`, `browse cheap` or `save tokens browsing`. In French, `navigation économe` or `économise les tokens` work too. The agent replies in your language.
