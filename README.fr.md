@@ -68,12 +68,6 @@ Si oui, il utilise celui-là.
 
 </details>
 
-## L'obtenir
-
-**Claude Code** : ce dépôt est aussi une marketplace de plugins. Ajoute `pixel-noir/lean-surf` depuis le menu des plugins, puis active **lean-surf**.
-
-**Autres agents** qui chargent des fichiers de skill : copie le dossier `skills/lean-surf` dans le dossier de skills de ton agent.
-
 ## Utilisation
 
 Il s'active tout seul dès qu'une tâche a besoin d'une page web ou d'un outil de navigation. Tu peux aussi dire `navigation économe`, `économise les tokens` ou `lean-surf`. Les déclencheurs anglais (`browse cheap`, `save tokens browsing`) marchent aussi. L'agent répond toujours dans ta langue.
