@@ -68,6 +68,10 @@ Si oui, il utilise celui-là.
 
 </details>
 
+## Où le trouver
+
+**lean-surf** est dans l'annuaire Claude. Les liens sont sur la [page principale](./).
+
 ## Utilisation
 
 Il s'active tout seul dès qu'une tâche a besoin d'une page web ou d'un outil de navigation. Tu peux aussi dire `navigation économe`, `économise les tokens` ou `lean-surf`. Les déclencheurs anglais (`browse cheap`, `save tokens browsing`) marchent aussi. L'agent répond toujours dans ta langue.
